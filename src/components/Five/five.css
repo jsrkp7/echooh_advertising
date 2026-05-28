@@ -1,0 +1,383 @@
+.fi{
+    height: 150vh;
+    font-family: "bord";
+    position: relative;
+    background-color: #ebe4ea;
+    background-image:
+        radial-gradient(
+            ellipse 90% 65% at 0% 30%,
+            rgba(150, 110, 160, 0.12),
+            transparent 55%
+        ),
+        radial-gradient(
+            ellipse 80% 50% at 100% 70%,
+            rgba(130, 95, 145, 0.1),
+            transparent 50%
+        ),
+        linear-gradient(165deg, #f2ecf4 0%, #e3dae8 50%, #d9cfe0 100%);
+}
+
+.blog-back{
+    top: 5px;
+    min-width: 99%;
+    min-height: 110%;
+    border-radius: 30px;
+    margin-left: 5px;
+    margin-right: 5px;
+    position: relative;
+    overflow-x: hidden;
+    overflow: hidden;
+    background-color: #161022;
+    background-image:
+        radial-gradient(
+            ellipse 85% 55% at 100% 0%,
+            rgba(130, 100, 200, 0.28),
+            transparent 55%
+        ),
+        radial-gradient(
+            ellipse 70% 45% at 0% 100%,
+            rgba(80, 140, 180, 0.14),
+            transparent 50%
+        ),
+        linear-gradient(185deg, #1f1830 0%, #14101f 55%, #0e0c16 100%);
+    z-index: 1;
+}
+
+.blog-head{
+    position: absolute;
+    margin-top: 10%;
+    left: 80%;
+    font-size: 17vw;
+    color: white;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+
+.blog-about{
+    font-family: "nanu";
+	font-size: 1.1vw;
+    text-align: left;
+    position: absolute;
+    top: 200px;
+    left: 40px;
+    color: white;
+}
+
+.cards{
+    top: 400px;
+    left: 40px;
+    width: 23%;
+    height: 45%;
+    border-radius: 30px;
+    border:  1px dashed white;
+    margin-left: 5px;
+    margin-right: 5px;
+    position: absolute;
+    overflow-x: hidden;
+}
+
+.card-head{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+	font-size: 3vw;
+    text-align: left;
+    position: absolute;
+    font-weight: 700;
+    left: 10px;
+    right: 3px;
+    top: 10px;
+}
+
+
+.cards-2{
+    top: 450px;
+    left: 450px;
+    width: 23%;
+    height: 45%;
+    border-radius: 30px;
+    border:  1px dashed white;
+    margin-left: 5px;
+    margin-right: 5px;
+    position: absolute;
+    overflow-x: hidden;
+}
+
+.card-head-2{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+	font-size: 3vw;
+    text-align: left;
+    position: absolute;
+    font-weight: 700;
+    left: 10px;
+    right: 3px;
+    top: 10px;
+}
+
+
+.cards-3{
+    top: 400px;
+    left: 870px;
+    width: 23%;
+    height: 45%;
+    border-radius: 30px;
+    border:  1px dashed white;
+    margin-left: 5px;
+    margin-right: 5px;
+    position: absolute;
+    overflow-x: hidden;
+}
+
+.cards-4{
+    top: 1000px;
+    left: 100px;
+    width: 23%;
+    height: 45%;
+    border-radius: 30px;
+    border:  1px dashed white;
+    margin-left: 5px;
+    margin-right: 5px;
+    position: absolute;
+    overflow: hidden;
+}
+
+.cards-5{
+    top: 1000px;
+    left: 600px;
+    width: 23%;
+    height: 45%;
+    border-radius: 30px;
+    border:  1px dashed white;
+    margin-left: 5px;
+    margin-right: 5px;
+    position: absolute;
+    overflow: hidden;
+}
+
+.cards-6{
+    top: 1000px;
+    left: 1000px;
+    width: 23%;
+    height: 45%;
+    border-radius: 30px;
+    border:  1px dashed white;
+    margin-left: 5px;
+    margin-right: 5px;
+    position: absolute;
+    overflow: hidden;
+}
+
+
+.footer{
+    top: 1%;
+    min-width: 99%;
+    min-height: 40%;
+    border-radius: 30px;
+    border: 1px dotted black;
+    margin-left: 5px;
+    margin-right: 5px;
+    position: relative;
+    overflow-x: hidden;
+    overflow: hidden;
+    background-color: rgb(255, 255, 255);
+}
+
+.digi{
+    font-family: "nanu";
+	font-size: 1.1vw;
+    font-weight: bold;
+    color: black;
+    position: absolute;
+    top: 10px;
+    left: 43%;
+    text-align: center;
+}
+
+.get-in{
+	font-size: 19vw;
+    font-weight: bold;
+    color: black;
+    position: absolute;
+    top: -100px;
+    left: 13%;
+    text-align: center;
+}
+
+.credit{
+    font-size: 10vw;
+    font-weight: bold;
+    color: black;
+    position: absolute;
+    text-decoration: none;
+    left: 10px;
+}
+
+.credit:after{
+    content: '';
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 10px;
+  bottom: 0;
+  left: 0;
+  background-color: black;
+  transform-origin: bottom right;
+  transition: transform 0.25s ease-out;
+}
+.credit:hover:after {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+  }
+  
+
+.footer:hover{
+    color: white;
+    background-color: black;
+    border: 1px dotted white;
+}
+.get-in:hover{
+    color: white;
+}
+
+
+.get-in:after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 10px;
+  bottom: 0;
+  left: 0;
+  background-color: white;
+  transform-origin: bottom right;
+  transition: transform 0.25s ease-out;
+}
+
+.get-in:hover:after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+
+@media (max-width: 767px) {
+    .fi {
+        height: auto;
+        min-height: auto;
+        padding-bottom: clamp(4rem, 18vw, 7rem);
+        overflow-x: hidden;
+    }
+
+    .blog-back {
+        --blog-cards-top: clamp(11rem, 46vw, 14rem);
+        --blog-card-gap: clamp(168px, 44vw, 228px);
+        min-height: calc(var(--blog-cards-top) + 6 * var(--blog-card-gap) + 2rem);
+        padding-bottom: 1.5rem;
+        border-radius: 20px;
+        margin-left: 4px;
+        margin-right: 4px;
+    }
+
+    .blog-head {
+        position: relative;
+        left: auto;
+        margin: 0;
+        padding: clamp(2.5rem, 12vw, 3.5rem) 16px 0.5rem;
+        transform: none;
+        font-size: clamp(3rem, 16vw, 4rem);
+        text-align: center;
+    }
+
+    .blog-about {
+        position: relative;
+        top: auto;
+        left: auto;
+        padding: 0 18px 1.5rem;
+        font-size: clamp(0.85rem, 3.6vw, 1rem);
+        line-height: 1.5;
+        max-width: 36rem;
+        margin: 0 auto;
+        text-align: left;
+    }
+
+    .cards,
+    .cards-2,
+    .cards-3,
+    .cards-4,
+    .cards-5,
+    .cards-6 {
+        position: absolute;
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+        width: min(calc(100% - 32px), 340px);
+        height: clamp(152px, 40vw, 210px);
+        top: auto;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .cards {
+        top: var(--blog-cards-top);
+    }
+
+    .cards-2 {
+        top: calc(var(--blog-cards-top) + var(--blog-card-gap));
+    }
+
+    .cards-3 {
+        top: calc(var(--blog-cards-top) + 2 * var(--blog-card-gap));
+    }
+
+    .cards-4 {
+        top: calc(var(--blog-cards-top) + 3 * var(--blog-card-gap));
+    }
+
+    .cards-5 {
+        top: calc(var(--blog-cards-top) + 4 * var(--blog-card-gap));
+    }
+
+    .cards-6 {
+        top: calc(var(--blog-cards-top) + 5 * var(--blog-card-gap));
+    }
+
+    .card-head,
+    .card-head-2 {
+        font-size: clamp(0.95rem, 4vw, 1.1rem);
+    }
+
+    .footer {
+        min-height: clamp(200px, 55vw, 280px);
+        margin-top: 1rem;
+        border-radius: 20px;
+        margin-left: 4px;
+        margin-right: 4px;
+    }
+
+    .digi {
+        position: relative;
+        left: auto;
+        top: auto;
+        padding: 1.25rem 16px 0;
+        font-size: clamp(0.8rem, 3.5vw, 0.95rem);
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .get-in {
+        position: relative;
+        top: auto;
+        left: auto;
+        font-size: clamp(2.5rem, 14vw, 3.5rem);
+        padding: 0.5rem 12px 1rem;
+        line-height: 1;
+    }
+
+    .credit {
+        position: relative;
+        left: auto;
+        display: block;
+        padding: 1.5rem 16px 0;
+        font-size: clamp(1.25rem, 6vw, 1.75rem);
+        word-break: break-word;
+    }
+}

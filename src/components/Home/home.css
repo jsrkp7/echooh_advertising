@@ -1,0 +1,271 @@
+.h{
+    height: 100vh;
+    font-family: "bord";
+}
+
+.h-main{
+    top: 5px;
+    min-width: auto;
+    min-height: 99%;
+    border-radius: 30px;
+    margin-left: 5px;
+    margin-right: 5px;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.backdrop{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.logo{
+    position: absolute;
+    top: 12px;
+    left: 32px;
+    z-index: 3;
+    line-height: 0;
+    display: inline-block;
+}
+
+.header-logo{
+    height: clamp(44px, 6vw, 72px);
+    width: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.nav-links{
+    display: inline-block;
+    position: absolute;
+    z-index: 3;
+    top: 22px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+.Button {
+    position: relative;
+	top: 25px;
+    margin: 0px 5px 0px;
+	border-radius: 28px;
+	border: 2px dotted white;
+	display: inline-block;
+	cursor: pointer;
+	color: white;
+    font-family: "nanu";
+	font-size: 1.1vw;
+	padding: 5px 10px;
+	text-decoration: none;
+}
+.Button:hover {
+	background-color:white;
+    color: black;
+    border: none;
+}
+
+.langu{
+    display: inline-block;
+    position: absolute;
+    z-index: 3;
+    top: 22px;
+    right: 32px;
+    left: auto;
+    transform: none;
+}
+
+
+.Button {
+    position: relative;
+	top: 25px;
+    margin: 0px 5px 0px;
+	border-radius: 28px;
+	border: 2px dotted white;
+	display: inline-block;
+	cursor: pointer;
+	color: white;
+    font-family: "nanu";
+	font-size: 1.1vw;
+	padding: 5px 10px;
+	text-decoration: none;
+}
+.Button:hover {
+	background-color:white;
+    color: black;
+    border: none;
+}
+
+.heading{
+    position: absolute;
+    color: white;
+    font-size: clamp(2.25rem, 10.5vw, 7.5rem);
+    line-height: 1.06;
+    letter-spacing: -0.02em;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    text-align: center;
+    max-width: min(94vw, 1200px);
+    padding: 0 1rem;
+    box-sizing: border-box;
+}
+
+.heading-tagline{
+    display: block;
+    margin-top: 0.5em;
+    font-family: "nanu", system-ui, sans-serif;
+    font-size: clamp(0.85rem, 2.1vw, 1.35rem);
+    line-height: 1.4;
+    letter-spacing: 0.02em;
+    font-weight: normal;
+    max-width: 32em;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.view{
+    z-index: 2;
+    position: absolute;
+    top: 85%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+.Button-view {
+    position: relative;
+    margin: 0px 5px 0px;
+	border-radius: 28px;
+	border: 2px dotted white;
+	display: inline-block;
+	cursor: pointer;
+	color: white;
+    font-family: "nanu";
+	font-size: 1.1vw;
+	padding: 20px 15px;
+	text-decoration: none;
+}
+.Button-view:hover {
+	background-color:white;
+    color: black;
+    border: none;
+}
+
+.date{
+    z-index: 2;
+    position: absolute;
+    top: 92%;
+    left: 5%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 1vw;
+    font-family: "nanu";
+}
+
+.company{
+    z-index: 2;
+    position: absolute;
+    top: 92%;
+    left: 95%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 1vw;
+    font-family: "nanu";
+}
+
+.ck{
+    height: auto;
+    width: clamp(40px, 5vw, 56px);
+    object-fit: contain;
+}
+
+.Button--lang{
+    cursor: default;
+    opacity: 0.85;
+}
+
+.Button--lang:hover{
+    background-color: transparent;
+    color: white;
+    border: 2px dotted white;
+}
+
+@media (max-width: 767px) {
+    .h-main {
+        border-radius: 20px;
+        margin-left: 4px;
+        margin-right: 4px;
+    }
+
+    .logo {
+        top: 10px;
+        left: 14px;
+    }
+
+    .header-logo {
+        height: clamp(36px, 10vw, 44px);
+    }
+
+    .nav-links {
+        top: 58px;
+        left: 0;
+        right: 0;
+        transform: none;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 6px 8px;
+        padding: 0 10px;
+        box-sizing: border-box;
+        max-width: 100%;
+    }
+
+    .Button {
+        top: 0;
+        margin: 0;
+        font-size: clamp(0.65rem, 2.8vw, 0.8rem);
+        padding: 6px 10px;
+        border-radius: 22px;
+    }
+
+    .langu {
+        top: 10px;
+        right: 14px;
+    }
+
+    .heading {
+        top: 50%;
+        padding: 0 1rem;
+        padding-top: 2.5rem;
+        max-width: 100%;
+    }
+
+    .heading-tagline {
+        font-size: clamp(0.8rem, 3.6vw, 0.95rem);
+    }
+
+    .view {
+        top: auto;
+        bottom: 18%;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .Button-view {
+        font-size: clamp(0.75rem, 3.2vw, 0.9rem);
+        padding: 14px 18px;
+    }
+
+    .date {
+        left: 1rem;
+        transform: translateY(-50%);
+        font-size: clamp(0.7rem, 3vw, 0.85rem);
+    }
+}

@@ -1,0 +1,165 @@
+.f{
+    height: 300vh;
+    font-family: "bord";
+    margin-top: 50%;
+    position: relative;
+    background-color: #e4eaf0;
+    background-image:
+        radial-gradient(
+            ellipse 95% 70% at 12% 25%,
+            rgba(100, 140, 185, 0.16),
+            transparent 58%
+        ),
+        radial-gradient(
+            ellipse 75% 55% at 88% 75%,
+            rgba(70, 110, 145, 0.12),
+            transparent 52%
+        ),
+        linear-gradient(200deg, #eef3f8 0%, #dde5ee 45%, #d0dbe8 100%);
+}
+
+.about-agency{
+    font-size: 3.2vw;
+    font-weight: bold;
+    position: absolute;
+    left: 20%;
+    margin-top: 5%;
+
+}
+
+.agency{
+    position: absolute;
+    margin-top: 75%;
+    left: 20%;
+    font-size: 17vw;
+    color: black;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+.agen{
+    top: 1050px;
+    min-width: auto;
+    min-height: 99%;
+    border-radius: 30px;
+    margin-left: 5px;
+    margin-right: 5px;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.agency-vid{
+    border-radius: 30px;
+}
+
+
+
+.Button-pos {
+    position: relative;
+	top: -80px;
+    float: left;
+    left: 50px;
+	border-radius: 28px;
+	border: 2px dotted black;
+	display: inline-block;
+	cursor: pointer;
+	color: black;
+    font-family: "nanu";
+	font-size: 1.1vw;
+	padding: 20px 15px;
+	text-decoration: none;
+}
+.Button-pos:hover {
+	background-color:black;
+    color: white;
+    border: none;
+}
+
+.about-text{
+    position: relative;
+    font-family: "nanu";
+	font-size: 1.1vw;
+    font-weight: 200;
+    text-align: left;
+    float: right;
+    right: 30px;
+    top: -150px;
+}
+
+@media (max-width: 767px) {
+    .f {
+        height: auto;
+        min-height: auto;
+        margin-top: 0;
+        padding: clamp(3rem, 10vw, 4.5rem) 16px clamp(4rem, 14vw, 6rem);
+        box-sizing: border-box;
+        overflow-x: hidden;
+    }
+
+    .about-agency {
+        position: relative;
+        left: auto;
+        margin: 0 auto 2.5rem;
+        width: 100%;
+        max-width: 36rem;
+        font-size: clamp(1rem, 4.5vw, 1.35rem);
+        line-height: 1.45;
+        text-align: left;
+        box-sizing: border-box;
+    }
+
+    .agency {
+        position: relative;
+        margin: 0 0 1rem;
+        left: auto;
+        transform: none;
+        font-size: clamp(3.5rem, 18vw, 5rem);
+        text-align: left;
+        line-height: 0.95;
+    }
+
+    .agen {
+        top: auto;
+        width: 100%;
+        margin: 0 0 2rem;
+        min-height: 0;
+        aspect-ratio: 16 / 10;
+        max-height: 70vh;
+    }
+
+    .agency-vid {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    .texxt-area {
+        position: relative;
+        clear: both;
+        overflow: hidden;
+        padding: 0 0 2rem;
+        z-index: 1;
+    }
+
+    .Button-pos {
+        float: none;
+        left: auto;
+        display: inline-block;
+        margin: 0 0 1.25rem;
+        font-size: clamp(0.8rem, 3.5vw, 0.95rem);
+        padding: 14px 18px;
+    }
+
+    .about-text {
+        float: none;
+        right: auto;
+        top: auto;
+        width: 100%;
+        max-width: 36rem;
+        margin: 0 auto;
+        font-size: clamp(0.85rem, 3.6vw, 1rem);
+        line-height: 1.55;
+        text-align: left;
+    }
+}
